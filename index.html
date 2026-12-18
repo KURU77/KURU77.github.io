@@ -209,7 +209,7 @@
 <section id="apps">
   <div class="sec-head">
     <h2>おもなアプリ</h2>
-    <span class="count">24件</span>
+    <span class="count">29件</span>
   </div>
   <p class="sec-note">リンクを開くとすぐに使えます（インストール不要）。</p>
 
@@ -694,6 +694,106 @@
       <ul class="tags"><li>HTML 1ファイル</li><li>GHK / Nernst</li><li>ヒートマップ</li><li>CSV 書き出し</li></ul>
       <div class="actions">
         <a class="btn btn-primary" href="https://kuru77.github.io/ion-swap-lab/">アプリを開く</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <div class="ico">✍️</div>
+        <div>
+          <h3>直記</h3>
+          <p class="kicker">chokki</p>
+        </div>
+      </div>
+      <p class="desc">
+        毎日書く前提をやめて、<b>書きたくなったときだけ</b>開く記録アプリ。
+        書くのは本文（と、気が向けば気分）だけで、日付・祝日・二十四節気・月齢・天気・気温・現在地・書いた時刻は自動で入ります。
+        書いたものは「見る」を押さない限り画面に出ないので、前に書いたことに引きずられません。
+        あとからカレンダーや、ことば・場所・天気・祝日名での検索で探せます。
+      </p>
+      <ul class="tags"><li>HTML 1ファイル</li><li>天気・暦を自動入力</li><li>PWA</li><li>端末内保存</li></ul>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://kuru77.github.io/chokki/">アプリを開く</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <div class="ico">📊</div>
+        <div>
+          <h3>シートまとめ</h3>
+          <p class="kicker">sheet-merge</p>
+        </div>
+      </div>
+      <p class="desc">
+        txt・csv・xlsx をまとめてドロップすると、<b>1ファイル = 1シート</b>の Excel 1冊にまとめます。
+        Shift_JIS・UTF-16 や、タブ・カンマ・スペース区切りを自動で判定するので、
+        測定器が吐き出したテキストもそのまま読み込めます。
+        実験データを1冊にまとめる手作業がなくならなかったので作りました。処理はブラウザの中だけで完結します。
+      </p>
+      <ul class="tags"><li>PWA</li><li>xlsx 書き出し</li><li>文字コード自動判定</li><li>端末内処理</li></ul>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://kuru77.github.io/sheet-merge/">アプリを開く</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <div class="ico">🌅</div>
+        <div>
+          <h3>日の出マップ</h3>
+          <p class="kicker">sunrise-heatmap</p>
+        </div>
+      </div>
+      <p class="desc">
+        日時・標高・緯度経度から日の出の時刻を計算し、<b>日本と世界のヒートマップ</b>で表示します。
+        日付や時刻のスライダーを再生すると、季節や時刻で日の出の線が動く様子が見られます。
+        地点を選べば方角・南中・日の入・昼の長さも分かります。
+        国立天文台 暦計算室の表（366件）と照合して、差は最大0.52分でした。
+      </p>
+      <ul class="tags"><li>HTML/CSS/JS</li><li>天文計算</li><li>地図描画</li><li>PWA</li></ul>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://kuru77.github.io/sunrise-heatmap/">アプリを開く</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <div class="ico">✏️</div>
+        <div>
+          <h3>過去問しんちょく帳</h3>
+          <p class="kicker">kakomon-tracker</p>
+        </div>
+      </div>
+      <p class="desc">
+        過去問集の<b>周回記録</b>を管理するアプリ（国家公務員総合職・教養区分の参考書を収録）。
+        問題ごとに1〜6周目の日付と○（解けた）・△（解けなかった）を残し、
+        選んだテーマが終わるまでの時間と完了日、週に何テーマ必要かを試算します。
+        収録しているのはテーマ名と問題数だけで、問題文や解説は含みません。Excel から参考書を足せます。
+      </p>
+      <ul class="tags"><li>外部ライブラリなし</li><li>周回記録</li><li>所要時間の試算</li><li>端末内保存</li></ul>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://kuru77.github.io/kakomon-tracker/">アプリを開く</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <div class="ico">💴</div>
+        <div>
+          <h3>有料note準備帳</h3>
+          <p class="kicker">paid-note-kit</p>
+        </div>
+      </div>
+      <p class="desc">
+        note で有料記事を出すまでに必要なものを1つにまとめたアプリ。
+        <b>心得・連載予定・ネタ帳・記事プラン・勉強時間・売上</b>を行き来せずに扱えます。
+        勉強タイマーは区分ごとに計って、Excel の勉強記録に貼れる形でコピーできます。
+        その年の所得が目安の線（初期値20万円）に近づくと知らせます。
+      </p>
+      <ul class="tags"><li>外部ライブラリなし</li><li>勉強タイマー</li><li>売上・経費</li><li>端末内保存</li></ul>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://kuru77.github.io/paid-note-kit/">アプリを開く</a>
       </div>
     </article>
 

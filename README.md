@@ -36,6 +36,11 @@
 | 📅 学会大会カレンダー | 日本国内の学会大会を7グループ・24分野で探し、公式ページへ移動。★を付けてまとめて.ics書き出し | [開く](https://kuru77.github.io/gakkai-calendar/) |
 | 💸 貸し借り帳 | 誰に・いくら貸した／借りたかを返済まで記録。相手ごとの差し引き、円・ドル対応 | [開く](https://kuru77.github.io/kashikari-cho/) |
 | ⚡ イオン置換ラボ | 神経細胞のNa⁺・K⁺・Ca²⁺を別の金属イオンに置換したときの平衡電位・静止膜電位を試算 | [開く](https://kuru77.github.io/ion-swap-lab/) |
+| ✍️ 直記 | 書きたくなったときだけ書く記録アプリ。日付・祝日・二十四節気・月齢・天気・現在地は自動入力 | [開く](https://kuru77.github.io/chokki/) |
+| 📊 シートまとめ | txt・csv・xlsxを1ファイル=1シートでxlsx 1冊に。文字コードと区切りを自動判定 | [開く](https://kuru77.github.io/sheet-merge/) |
+| 🌅 日の出マップ | 日時・標高・緯度経度から日の出時刻を計算し、日本と世界のヒートマップで表示 | [開く](https://kuru77.github.io/sunrise-heatmap/) |
+| ✏️ 過去問しんちょく帳 | 過去問集の1〜6周目の記録と、所要時間・完了日・週ペースの試算 | [開く](https://kuru77.github.io/kakomon-tracker/) |
+| 💴 有料note準備帳 | note有料記事の心得・連載予定・ネタ・記事プラン・勉強時間・売上をまとめて管理 | [開く](https://kuru77.github.io/paid-note-kit/) |
 
 ### そのほか
 
