@@ -40,7 +40,6 @@
 | 📊 シートまとめ | txt・csv・xlsxを1ファイル=1シートでxlsx 1冊に。文字コードと区切りを自動判定 | [開く](https://kuru77.github.io/sheet-merge/) |
 | 🌅 日の出マップ | 日時・標高・緯度経度から日の出時刻を計算し、日本と世界のヒートマップで表示 | [開く](https://kuru77.github.io/sunrise-heatmap/) |
 | ✏️ 過去問しんちょく帳 | 過去問集の1〜6周目の記録と、所要時間・完了日・週ペースの試算 | [開く](https://kuru77.github.io/kakomon-tracker/) |
-| 💴 有料note準備帳 | note有料記事の心得・連載予定・ネタ・記事プラン・勉強時間・売上をまとめて管理 | [開く](https://kuru77.github.io/paid-note-kit/) |
 
 ### そのほか
 
